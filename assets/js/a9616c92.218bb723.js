@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkcloudpbx_portal_docs=globalThis.webpackChunkcloudpbx_portal_docs||[]).push([[4454],{53593:l=>{l.exports=JSON.parse('{"label":"10.1.0","permalink":"/cloudpbx-portal-docs/blog/tags/10-1-0","allTagsPath":"/cloudpbx-portal-docs/blog/tags","count":1}')}}]);
